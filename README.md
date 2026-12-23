@@ -33,27 +33,7 @@
   </a>
 </div>
 
-<!-- SECURITY LABS: ROW 1 -->
 
-<div align="center">
-  <a href="https://github.com/rishi-blueteam/Windows-Endpoint-Monitoring-Wazuh-">
-    <img src="./assets/projects/windows-wazuh-v3.svg" width="49%" alt="Windows Endpoint Monitoring"/>
-  </a>
-  <a href="https://github.com/rishi-blueteam/Security_Plus_Certification-Labs">
-    <img src="./assets/projects/security-labs-v3.svg" width="49%" alt="Security+ Labs"/>
-  </a>
-</div>
-
-<!-- SECURITY LABS: ROW 2 -->
-
-<div align="center">
-  <a href="https://github.com/rishi-blueteam/SOC-Simulator-Linux">
-    <img src="./assets/projects/soc-linux-v3.svg" width="49%" alt="SOC Simulator Linux"/>
-  </a>
-  <a href="https://github.com/rishi-blueteam?tab=repositories">
-    <img src="./assets/projects/more-v3.svg" width="49%" alt="More Projects"/>
-  </a>
-</div>
 
 
 <!-- ================= TOOLS & TECHNOLOGIES ================= -->
