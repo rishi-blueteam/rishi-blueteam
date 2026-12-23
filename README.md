@@ -49,3 +49,17 @@
        alt="Tools and Technologies"/>
 </div>
 
+
+<!-- ================= OPERATIONS ACTIVITY ================= -->
+<div align="center">
+  <img src="./assets/operations/section-header.svg" width="100%" alt="Operations Activity"/>
+</div>
+
+<div align="center">
+  <img src="./assets/operations/soc-operations.svg" width="100%" alt="SOC Operations statistics and activity heatmap"/>
+</div>
+
+<div align="center">
+  <img src="./assets/operations/helpdesk-operations.svg" width="100%" alt="IT Help Desk Operations statistics and activity heatmap"/>
+</div>
+
